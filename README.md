@@ -5,14 +5,7 @@ KGMCQD 是一款专为 Minecraft 服务器管理员 设计的轻量级图形化�
 # 许可证：GNU General Public License v3.0 + kgdream 附加条款
 # 当前版本：（请到网盘查看）
 
-# 下载链接：https://qkzm.lanzouu.com/b0188grk4b
-# 提取码：qkzm
-# 下载链接：https://qkzm.lanzouu.com/b0188grk4b
-# 提取码：qkzm
-# 下载链接：https://qkzm.lanzouu.com/b0188grk4b
-# 提取码：qkzm
-# 下载链接：https://qkzm.lanzouu.com/b0188grk4b
-# 提取码：qkzm
+# 下载链接：https://qkzm.cc.cd
 
 # ✨ 主要功能
 服务器核心管理
